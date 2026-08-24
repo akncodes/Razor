@@ -1,5 +1,4 @@
 services:
-  # 1. FastAPI Backend API Service
   - type: web
     name: reviveai-backend
     runtime: python
@@ -30,7 +29,6 @@ services:
       - key: LLM_API_KEY
         sync: false
 
-  # 2. Asynchronous Event Worker
   - type: worker
     name: reviveai-worker
     runtime: python
@@ -55,14 +53,12 @@ services:
       - key: LLM_API_KEY
         sync: false
 
-databases:
-  # 3. Managed PostgreSQL Database
-  - name: reviveai-db
-    databaseName: reviveai
-    user: postgres
-    plan: free
-
-  # 4. Managed Redis
-  - name: reviveai-redis
+  - type: redis
+    name: reviveai-redis
     plan: free
     ipAllowList: []
+
+databases:
+  - name: reviveai-db
+    databaseName: reviveai
+    plan: free
