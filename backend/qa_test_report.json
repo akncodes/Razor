@@ -1,0 +1,144 @@
+{
+  "timestamp": "2026-08-24T21:43:18.898715+00:00",
+  "summary": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0,
+    "pass_rate_percent": 100.0,
+    "elapsed_seconds": 14.456443071365356
+  },
+  "tests": [
+    {
+      "category": "Unit: Policy Engine",
+      "name": "UT-001: Allowed Action Validation",
+      "passed": true,
+      "details": "Decision: PolicyDecision.APPROVED"
+    },
+    {
+      "category": "Unit: Policy Engine",
+      "name": "UT-002: Opt-out Block Rule",
+      "passed": true,
+      "details": "Decision: PolicyDecision.REJECTED"
+    },
+    {
+      "category": "Unit: Policy Engine",
+      "name": "UT-003: High-Value Human Approval Guard",
+      "passed": true,
+      "details": "Decision: PolicyDecision.REQUIRES_HUMAN_APPROVAL"
+    },
+    {
+      "category": "Unit: ML Engine",
+      "name": "UT-004: Recovery Probability & Risk Scoring",
+      "passed": true,
+      "details": "Recovery: 0.95, Risk: 4"
+    },
+    {
+      "category": "Unit: Rule Engine",
+      "name": "UT-005: Event Classification",
+      "passed": true,
+      "details": "Type: EventType.PAYMENT_FAILURE"
+    },
+    {
+      "category": "API: Core",
+      "name": "API-001: Health Endpoint (/health)",
+      "passed": true,
+      "details": "Status: 200"
+    },
+    {
+      "category": "API: Core",
+      "name": "API-002: Root Info (/)",
+      "passed": true,
+      "details": "Body: {'message': 'ReviveAI API', 'docs': '/docs'}"
+    },
+    {
+      "category": "Web: UI",
+      "name": "WEB-001: Swagger UI Documentation Page (/docs)",
+      "passed": true,
+      "details": "Content-Length: 954 bytes"
+    },
+    {
+      "category": "API: Schema",
+      "name": "API-003: OpenAPI Specification (/openapi.json)",
+      "passed": true,
+      "details": "11 endpoints registered"
+    },
+    {
+      "category": "API: Recovery",
+      "name": "API-004: List Cases with Pagination (/api/recovery-cases)",
+      "passed": true,
+      "details": "Total Cases: 3"
+    },
+    {
+      "category": "API: Analytics",
+      "name": "API-005: Dashboard Metrics (/api/analytics/dashboard)",
+      "passed": true,
+      "details": "At Risk: INR 253,554"
+    },
+    {
+      "category": "API: Analytics",
+      "name": "API-006: Revenue Breakdown (/api/analytics/revenue)",
+      "passed": true,
+      "details": "Status: 200"
+    },
+    {
+      "category": "E2E: Pipeline",
+      "name": "E2E-001: Automated Low-Value Payment Failure Ingestion",
+      "passed": true,
+      "details": "Response: Simulated 'payment.failed' event queued."
+    },
+    {
+      "category": "E2E: Pipeline",
+      "name": "E2E-002: Auto-Case Created & Processed",
+      "passed": true,
+      "details": "Case: RC_C5153F3C"
+    },
+    {
+      "category": "E2E: Human Oversight",
+      "name": "E2E-003: High-Value Payment Ingestion",
+      "passed": true,
+      "details": "Triggered INR 3,00,000 case"
+    },
+    {
+      "category": "E2E: Human Oversight",
+      "name": "E2E-004: Policy Enforces AWAITING_APPROVAL Status",
+      "passed": true,
+      "details": "Case: RC_AB306579"
+    },
+    {
+      "category": "E2E: Human Oversight",
+      "name": "E2E-005: Human Approve Action Execution",
+      "passed": true,
+      "details": "Status: 200"
+    },
+    {
+      "category": "Security: Webhook",
+      "name": "SEC-001: Standard Webhook Ingestion",
+      "passed": true,
+      "details": "Status: 200"
+    },
+    {
+      "category": "Security: Idempotency",
+      "name": "SEC-002: Duplicate Event Idempotency Handling",
+      "passed": true,
+      "details": "Duplicate acknowledged safely"
+    },
+    {
+      "category": "WebSocket: Live Feed",
+      "name": "WS-001: Dashboard WebSocket Handshake & Welcome",
+      "passed": true,
+      "details": "Type: CONNECTED"
+    },
+    {
+      "category": "WebSocket: Live Feed",
+      "name": "WS-002: Ping/Pong Heartbeat Keep-Alive",
+      "passed": true,
+      "details": "Response: {'type': 'pong'}"
+    },
+    {
+      "category": "WebSocket: Case Feed",
+      "name": "WS-003: Case-Specific Subscription Stream",
+      "passed": true,
+      "details": "Subscribed to: case_test_552d19"
+    }
+  ]
+}

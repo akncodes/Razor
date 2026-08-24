@@ -1,0 +1,37 @@
+{
+  "model_name": "ReviveAI XGBoost Recovery Probability Model",
+  "model_version": "xgboost-v1",
+  "algorithm": "XGBClassifier",
+  "training_samples": 3000,
+  "features": [
+    "transaction_amount",
+    "customer_lifetime_value",
+    "payment_failure_count",
+    "payment_success_rate",
+    "days_overdue",
+    "previous_recovery_success",
+    "customer_activity_score",
+    "payment_method_score",
+    "subscription_age_days",
+    "average_payment_delay"
+  ],
+  "metrics": {
+    "roc_auc": 0.8617,
+    "pr_auc": 0.9197,
+    "brier_score": 0.1332,
+    "accuracy": 0.8222
+  },
+  "feature_importances": {
+    "payment_failure_count": 0.3097,
+    "average_payment_delay": 0.1408,
+    "days_overdue": 0.1162,
+    "previous_recovery_success": 0.0942,
+    "payment_success_rate": 0.0798,
+    "customer_activity_score": 0.0606,
+    "customer_lifetime_value": 0.054,
+    "payment_method_score": 0.0512,
+    "transaction_amount": 0.0477,
+    "subscription_age_days": 0.0457
+  },
+  "trained_at": "2026-08-22 11:38:15 UTC"
+}
